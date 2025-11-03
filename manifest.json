@@ -1,0 +1,20 @@
+{
+    "name": "web-test",
+    "description": "web performance test extension. Collecting specific website",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "home.html"
+    },
+    "permissions": [
+        "webRequest",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*",
+        "*://*.lilly.com"
+    ],
+    "background":{
+        "service_worker": "./scripts/autovisit.js"
+    }
+}
